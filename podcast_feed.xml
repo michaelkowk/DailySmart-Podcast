@@ -15,6 +15,17 @@
       <itunes:email>nickoo@qq.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>EP25: 别用意志力自残，翻篇力自动化</title>
+      <description>本期聚焦于‘翻篇力’的神经生物学与计算认知模型。底层逻辑参考了塔勒布的反脆弱理论与休伯曼的多巴胺动力学。当我们在心理上纠结于沉没成本时，大脑的杏仁核处于高负载状态，消耗了前额叶的决策带宽。利用开源智能体（如AutoGPT或定制Agent）实现业务流程的自动化，本质上是引入‘心智外包’，将必须执行但易引发内耗的琐事剥离，从而腾出带宽进行认知重组。芒格的逆向思维模型告诉我们，翻篇并非懦弱，而是通过单方面宣布停火，停止对自身注意力的持续损耗，将‘一地鸡毛’转化为构建自动化系统的燃料（反脆弱），从而实现从情绪内耗到数字杠杆的跃迁。</description>
+      <pubDate>Thu, 03 Dec 2026 01:34:11 GMT</pubDate>
+      <guid isPermaLink="false">EP25_20261203.mp3</guid>
+      <enclosure url="https://github.com/michaelkowk/DailySmart-Podcast/releases/download/v20261203/EP25_20261203.mp3" length="12094316" type="audio/mpeg" />
+      <itunes:duration>08:23</itunes:duration>
+      <itunes:summary>本期聚焦于‘翻篇力’的神经生物学与计算认知模型。底层逻辑参考了塔勒布的反脆弱理论与休伯曼的多巴胺动力学。当我们在心理上纠结于沉没成本时，大脑的杏仁核处于高负载状态，消耗了前额叶的决策带宽。利用开源智能体（如AutoGPT或定制Agent）实现业务流程的自动化，本质上是引入‘心智外包’，将必须执行但易引发内耗的琐事剥离，从而腾出带宽进行认知重组。芒格的逆向思维模型告诉我们，翻篇并非懦弱，而是通过单方面宣布停火，停止对自身注意力的持续损耗，将‘一地鸡毛’转化为构建自动化系统的燃料（反脆弱），从而实现从情绪内耗到数字杠杆的跃迁。</itunes:summary>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/michaelkowk/DailySmart-Podcast@main/cover_v3_titanium_gold_enlarged.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>EP24: 别让鸡毛锁住你的未来</title>
       <description>本期核心拆解：1.神经生化机制：长期负面反刍激活杏仁核与皮质醇反馈回路，通过AI自动化逆向分析软件逻辑（例如利用Cursor/Claude进行任务拆解与自动流程化），将认知带宽从琐事内耗中剥离。2.思维模型：运用芒格的‘逆向思考’模型，定义‘什么行为会导致生活失控’，并利用反脆弱逻辑将创伤转化为数字资产。3.系统防线：构建免许可数字杠杆，将重复性情绪决策外包给AI智能体，强制进入‘系统2’理性运作区，实现心理层面的单方停火与战略进化。</description>
       <pubDate>Tue, 01 Dec 2026 20:25:20 GMT</pubDate>
