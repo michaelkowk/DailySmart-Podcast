@@ -15,6 +15,17 @@
       <itunes:email>nickoo@qq.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>EP35: 别再坚持了，这才是重启人生的真谛</title>
+      <description>本期核心基于生命黑客Max的重启逻辑，拆解了‘坚持’神话背后的生化陷阱。核心机制包括：1. 身份重塑的伪科学性，身份应由行为记录而非镜前宣言定义；2. ‘空窗期’（Gap）指标，这是衡量复原力的唯一关键，而非摔倒次数；3. 沉没成本与内在防御机制，通过IFS（内在家庭系统）视角，识别出‘躺平’带来的隐形收益——即保护自己免受外界嘲笑的负面反馈。实操协议通过13小时的系统过载与清单化，将抽象的意志力转化为可测量的物理动作。</description>
+      <pubDate>Fri, 25 Dec 2026 20:36:53 GMT</pubDate>
+      <guid isPermaLink="false">EP35_20261226.mp3</guid>
+      <enclosure url="https://github.com/michaelkowk/DailySmart-Podcast/releases/download/v20261226/EP35_20261226.mp3" length="8701100" type="audio/mpeg" />
+      <itunes:duration>06:02</itunes:duration>
+      <itunes:summary>本期核心基于生命黑客Max的重启逻辑，拆解了‘坚持’神话背后的生化陷阱。核心机制包括：1. 身份重塑的伪科学性，身份应由行为记录而非镜前宣言定义；2. ‘空窗期’（Gap）指标，这是衡量复原力的唯一关键，而非摔倒次数；3. 沉没成本与内在防御机制，通过IFS（内在家庭系统）视角，识别出‘躺平’带来的隐形收益——即保护自己免受外界嘲笑的负面反馈。实操协议通过13小时的系统过载与清单化，将抽象的意志力转化为可测量的物理动作。</itunes:summary>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/michaelkowk/DailySmart-Podcast@main/cover_v3_titanium_gold_enlarged.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>EP34: 别再重复做琐事，构建自动化外挂</title>
       <description>本期拆解 Nous Research 的 Hermes Agent，核心在于‘动态上下文演进’机制。传统 AI 交互是碎片化的瞬时记忆，而 Hermes 通过递归记忆架构和模块化工作流编排，将用户偏好与项目语境固化为可复现的自动化系统。基于纳瓦尔的‘免许可杠杆’思维，它不仅是执行器，更是能随任务复杂度自适应推理的数字协作实体，将人的脑力带宽从重复劳动中解放出来，实现从单次指令到长期协作的跨越。</description>
       <pubDate>Fri, 25 Dec 2026 10:50:12 GMT</pubDate>
