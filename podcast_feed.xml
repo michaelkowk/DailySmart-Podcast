@@ -15,6 +15,17 @@
       <itunes:email>nickoo@qq.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>EP34: 别再重复做琐事，构建自动化外挂</title>
+      <description>本期拆解 Nous Research 的 Hermes Agent，核心在于‘动态上下文演进’机制。传统 AI 交互是碎片化的瞬时记忆，而 Hermes 通过递归记忆架构和模块化工作流编排，将用户偏好与项目语境固化为可复现的自动化系统。基于纳瓦尔的‘免许可杠杆’思维，它不仅是执行器，更是能随任务复杂度自适应推理的数字协作实体，将人的脑力带宽从重复劳动中解放出来，实现从单次指令到长期协作的跨越。</description>
+      <pubDate>Fri, 25 Dec 2026 10:50:12 GMT</pubDate>
+      <guid isPermaLink="false">EP34_20261225.mp3</guid>
+      <enclosure url="https://github.com/michaelkowk/DailySmart-Podcast/releases/download/v20261225/EP34_20261225.mp3" length="13680044" type="audio/mpeg" />
+      <itunes:duration>09:29</itunes:duration>
+      <itunes:summary>本期拆解 Nous Research 的 Hermes Agent，核心在于‘动态上下文演进’机制。传统 AI 交互是碎片化的瞬时记忆，而 Hermes 通过递归记忆架构和模块化工作流编排，将用户偏好与项目语境固化为可复现的自动化系统。基于纳瓦尔的‘免许可杠杆’思维，它不仅是执行器，更是能随任务复杂度自适应推理的数字协作实体，将人的脑力带宽从重复劳动中解放出来，实现从单次指令到长期协作的跨越。</itunes:summary>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/michaelkowk/DailySmart-Podcast@main/cover_v3_titanium_gold_enlarged.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>EP33: 聪明人为何越努力越焦虑？</title>
       <description>本期核心基于Dan Koe的五维思考模型，融合Naval的杠杆思维与Kahneman的系统2理论。底层机制在于大脑是能量吝啬鬼，默认倾向于低维的机械简化与部落化偏见。破解逻辑在于：通过思维层级（从本能到创造）的跨越与思维海拔（前置技能）的提升，将内在念头、集体文化、生理行为与制度系统进行四象限解构。关键在于从‘一维线性思考’转向‘五维演化视角’，利用反脆弱逻辑，将身份认同从‘我是一个固定的人’转化为‘我是持续进化的系统’，通过自动化工作流与二阶思维，规避情绪内耗。</description>
       <pubDate>Fri, 25 Dec 2026 03:39:21 GMT</pubDate>
