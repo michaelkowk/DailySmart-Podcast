@@ -15,6 +15,17 @@
       <itunes:email>nickoo@qq.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>EP64: 不会写代码也能年入百万的逻辑</title>
+      <description>本期拆解了Deniz构建数字资产的逻辑：1. 免许可杠杆（Permissionless Leverage）：利用Claude作为通用生成引擎，将琐碎的工具需求转化为标准化的代码产品。2. 系统思考（Systems Thinking）：拒绝重复劳动，将重复性工作（如合同模板、视频编辑系统）产品化。3. 逆向工程（Inversion）：从现有的付费痛点切入，而非从零创造需求。核心机制是‘代码+自动化工作流’，通过将个人生产力工具开源或售卖，实现一次构建、长尾复利。避开了‘SaaS已死’的伪命题，强调了将AI作为连接器，整合社会化数据与特定任务解决方案的非对称优势。</description>
+      <pubDate>Sat, 26 Dec 2026 20:28:39 GMT</pubDate>
+      <guid isPermaLink="false">EP64_20261227.mp3</guid>
+      <enclosure url="https://github.com/michaelkowk/DailySmart-Podcast/releases/download/v20261227/EP64_20261227.mp3" length="10711340" type="audio/mpeg" />
+      <itunes:duration>07:26</itunes:duration>
+      <itunes:summary>本期拆解了Deniz构建数字资产的逻辑：1. 免许可杠杆（Permissionless Leverage）：利用Claude作为通用生成引擎，将琐碎的工具需求转化为标准化的代码产品。2. 系统思考（Systems Thinking）：拒绝重复劳动，将重复性工作（如合同模板、视频编辑系统）产品化。3. 逆向工程（Inversion）：从现有的付费痛点切入，而非从零创造需求。核心机制是‘代码+自动化工作流’，通过将个人生产力工具开源或售卖，实现一次构建、长尾复利。避开了‘SaaS已死’的伪命题，强调了将AI作为连接器，整合社会化数据与特定任务解决方案的非对称优势。</itunes:summary>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/michaelkowk/DailySmart-Podcast@main/cover_v3_titanium_gold_enlarged.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>EP63: 别再找稳定！人生重启的硬核逻辑</title>
       <description>本期基于 @thedankoe 的核心洞察，解析了‘人生迷茫’的生化与认知逻辑。核心机制包括：1. 熵增定律（Entropy）：停止投入能量，系统必然陷入混乱；2. 技能产品化（Permissionless Leverage）：打破‘学习-考试-工作’的线性路径，通过解决真实问题进行迭代；3. 系统2干预：克服大脑对不确定性的天然恐惧，将‘试错’转化为一种低成本的算法。工作流：通过构建‘小型数字资产’，从被动等待就业转向主动创造价值，以反脆弱机制抵御职业不确定性。</description>
       <pubDate>Sat, 26 Dec 2026 11:04:58 GMT</pubDate>
