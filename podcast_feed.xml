@@ -15,6 +15,17 @@
       <itunes:email>nickoo@qq.com</itunes:email>
     </itunes:owner>
     <item>
+      <title>EP65: 普通人赚第一桶金的冷门路径</title>
+      <description>本期拆解基于 @dravenip 关于2027年AI商业化路径的洞察。核心机制：1. 信任溢价：AI解决了生产成本，但无法解决信任获取成本（Customer Trust）。2. 认知差杠杆：76%的小微企业在用AI，仅14%深度集成，中间巨大的‘咨询与流程搭建’空间就是普通人的机会。3.  Boring Pays 理论：越无聊、越琐碎的工作（如补齐未回复的评价、处理过时文档），竞争越小。利用系统2思维（理性分析）避开系统1（盲目追逐AI热点），将AI作为自动化工具，为实体业务提供‘交付确定性’而非‘AI概念’。</description>
+      <pubDate>Sun, 27 Dec 2026 20:42:13 GMT</pubDate>
+      <guid isPermaLink="false">EP65_20261228.mp3</guid>
+      <enclosure url="https://github.com/michaelkowk/DailySmart-Podcast/releases/download/v20261228/EP65_20261228.mp3" length="9814508" type="audio/mpeg" />
+      <itunes:duration>06:48</itunes:duration>
+      <itunes:summary>本期拆解基于 @dravenip 关于2027年AI商业化路径的洞察。核心机制：1. 信任溢价：AI解决了生产成本，但无法解决信任获取成本（Customer Trust）。2. 认知差杠杆：76%的小微企业在用AI，仅14%深度集成，中间巨大的‘咨询与流程搭建’空间就是普通人的机会。3.  Boring Pays 理论：越无聊、越琐碎的工作（如补齐未回复的评价、处理过时文档），竞争越小。利用系统2思维（理性分析）避开系统1（盲目追逐AI热点），将AI作为自动化工具，为实体业务提供‘交付确定性’而非‘AI概念’。</itunes:summary>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/michaelkowk/DailySmart-Podcast@main/cover_v3_titanium_gold_enlarged.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>EP64: 不会写代码也能年入百万的逻辑</title>
       <description>本期拆解了Deniz构建数字资产的逻辑：1. 免许可杠杆（Permissionless Leverage）：利用Claude作为通用生成引擎，将琐碎的工具需求转化为标准化的代码产品。2. 系统思考（Systems Thinking）：拒绝重复劳动，将重复性工作（如合同模板、视频编辑系统）产品化。3. 逆向工程（Inversion）：从现有的付费痛点切入，而非从零创造需求。核心机制是‘代码+自动化工作流’，通过将个人生产力工具开源或售卖，实现一次构建、长尾复利。避开了‘SaaS已死’的伪命题，强调了将AI作为连接器，整合社会化数据与特定任务解决方案的非对称优势。</description>
       <pubDate>Sat, 26 Dec 2026 20:28:39 GMT</pubDate>
